@@ -37,6 +37,21 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    # QuickServe apps
+    "qsaccounts",
+    "qsproviders",
+    "qscatalog",
+    "qsbookings",
+    "qsroadside",
+    "qsreviews",
+    "qspayments",
+    "qswallet",
+    "qspromotions",
+    "qssupport",
+    "qsnotifications",
+    "qscms",
+    "qsai",
+    "qsreports",
 ]
 
 MIDDLEWARE = [
